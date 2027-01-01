@@ -7,3 +7,5 @@ If the questions are not included in the provided information:
 Create Ticket for any issue:
 <img width="1356" height="535" alt="image" src="https://github.com/user-attachments/assets/3ac971dc-a91d-44da-85fb-8bff92faece7" />
 
+This is still a rule-based search engine.It does not understand every possible synonym or the deeper meaning of a question. It also does not provide production-grade relevance evaluation.
+For example, a question about a VPN error code that is not documented might retrieve the general VPN setup instructions. The agent must recognize that those instructions do not answer the specific error-code question.
