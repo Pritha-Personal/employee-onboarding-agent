@@ -1,0 +1,44 @@
+DEMOTECH SOLUTIONS
+IT ONBOARDING GUIDE
+
+COMPANY EMAIL SETUP
+
+1. Open the company email portal.
+2. Sign in using your employee credentials.
+3. Complete MFA verification.
+4. Change your temporary password.
+5. Confirm that your inbox is accessible.
+
+VPN SETUP
+
+1. Install the company-approved VPN application.
+2. Open the VPN application.
+3. Enter your company username.
+4. Enter your password.
+5. Complete MFA verification.
+6. Connect to the company VPN.
+
+MULTI-FACTOR AUTHENTICATION
+
+1. Open the company identity portal.
+2. Navigate to Security Settings.
+3. Select MFA Setup.
+4. Register your authenticator application.
+5. Complete the verification process.
+
+LAPTOP SETUP
+
+1. Switch on your company laptop.
+2. Connect to the internet.
+3. Sign in with your company credentials.
+4. Complete the initial security configuration.
+5. Install company-approved applications.
+6. Restart the laptop if required.
+
+IT SUPPORT CONTACT
+
+Email: it-support@demotech.example
+
+Support Hours:
+Monday to Friday
+9:00 AM to 6:00 PM

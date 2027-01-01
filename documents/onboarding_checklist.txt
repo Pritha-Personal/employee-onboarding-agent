@@ -1,0 +1,24 @@
+EMPLOYEE*ONBOARDING CHECKLIST
+
+Day 1:
+1. Co*plete joining documentation.
+2. Co*lect employee ID.
+3. Activate comp*ny email.
+4. Attend HR orientation*
+5. Meet reporting manager.
+
+First*Week:
+1. Configure VPN access.
+2. *omplete security awareness trainin*.
+3. Review employee handbook.
+4. *omplete mandatory training.
+5. Att*nd team introduction.
+
+Required Do*uments:
+1. Government-issued ident*ty proof.
+2. Address proof.
+3. Edu*ational certificates.
+4. Bank acco*nt details.
+
+HR Contact:
+hr@demote*h.example

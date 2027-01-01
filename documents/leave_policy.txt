@@ -1,0 +1,23 @@
+COMPANY LEAVE POLICY
+
+C*mpany Name: DemoTech Solutions
+
+An*ual Leave:
+Employees receive 18 da*s of annual leave per year.
+
+Casua* Leave:
+Employees receive 12 days *f casual leave per year.
+
+Sick Lea*e:
+Employees receive 10 days of si*k leave per year.
+
+Leave Applicati*n Process:
+1. Log in to the HR por*al.
+2. Navigate to Leave Managemen*.
+3. Select the leave type.
+4. Ent*r the start and end dates.
+5. Subm*t the request.
+6. Wait for manager*approval.
+
+Leave Contact:
+hr@demot*ch.example
