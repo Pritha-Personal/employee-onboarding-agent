@@ -2,7 +2,7 @@ from google.adk.agents import Agent
 
 from .hr_agent import root_agent as hr_agent
 from .it_agent import it_agent
-
+from security.prompt_guard import guard_model_input
 
 root_agent = Agent(
     name="employee_onboarding_coordinator",
@@ -66,5 +66,6 @@ ROUTING RULES:
     sub_agents=[
         hr_agent,
         it_agent
-    ]
+    ],
+    before_model_callback=guard_model_input
 )

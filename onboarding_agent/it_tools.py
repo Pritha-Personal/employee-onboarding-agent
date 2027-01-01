@@ -1,6 +1,7 @@
 from pathlib import Path
 from datetime import datetime, timezone
 from uuid import uuid4
+from security.prompt_guard import inspect_document_content
 import re
 
 DOCUMENTS_DIR = Path(__file__).resolve().parent.parent / "documents"
@@ -186,12 +187,18 @@ def search_it_documents(query: str) -> dict:
 
     for section in sections:
         score = calculate_score(query, section)
+        inspection = inspect_document_content(
+            section["content"]
+        )
+
+        if inspection["status"] != "success":
+            continue
 
         if score > 0:
             results.append({
                 "document": section["document"],
                 "section": section["title"],
-                "content": section["content"],
+                "content": inspection["content"],
                 "score": score
             })
 

@@ -1,4 +1,5 @@
 from pathlib import Path
+from security.prompt_guard import inspect_document_content
 import re
 
 DOCUMENTS_DIR = Path(__file__).resolve().parent.parent / "documents"
@@ -76,11 +77,16 @@ def search_hr_documents(query: str) -> dict:
             score = len(
                 query_words.intersection(paragraph_words)
             )
-
+            inspection = inspect_document_content(
+                paragraph.strip()
+            )
+    
+            if inspection["status"] != "success":
+                continue
             if score > 0:
                 results.append({
                     "document": filename,
-                    "content": paragraph.strip(),
+                    "content": inspection.strip(),
                     "score": score,
                 })
 
