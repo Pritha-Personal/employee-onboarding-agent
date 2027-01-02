@@ -86,7 +86,7 @@ def search_hr_documents(query: str) -> dict:
             if score > 0:
                 results.append({
                     "document": filename,
-                    "content": inspection.strip(),
+                    "content": inspection["content"],
                     "score": score,
                 })
 
