@@ -1,3 +1,14 @@
+Install: Python, VS Code, Google ADK
+Important: Use synthetic company data, not confidential employee information.
+Deliverable: Few sample documents ready for ingestion.
+
+Model - gemini-3.5-flash-lite
+
+Agent	Responsibility:
+Coordinator Agent	- Understands employee requests and routes them
+HR Agent -	Answers HR policy and onboarding questions
+IT Agent -	Provides IT setup guidance and creates mock tickets
+
 Questions from the provided information:
 <img width="1354" height="535" alt="image" src="https://github.com/user-attachments/assets/1e85f987-0ffb-42ec-b92a-8fe153f4f77a" />
 
